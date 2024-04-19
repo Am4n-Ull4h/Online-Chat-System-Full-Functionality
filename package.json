@@ -9,9 +9,9 @@
   "main": "server.js",
   "type": "module",
   "scripts": {
-    "start": "node backend/server.js",
-    "dev": "nodemon backend/server.js",
-    "build": "npm install && npm install --prefix frontend && npm run build --prefix frontend"
+    "start": "node init && node backend/server.js",
+    "dev": "node init && nodemon backend/server.js",
+    "build": "node init && npm install && npm install --prefix frontend && npm run build --prefix frontend"
   },
   "keywords": [
     "react",
